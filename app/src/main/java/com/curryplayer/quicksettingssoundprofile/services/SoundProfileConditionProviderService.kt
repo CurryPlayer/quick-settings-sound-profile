@@ -9,7 +9,15 @@ enable the addition of an AutomaticZenRule via a ConditionProviderService.
 It ensures backward compatibility despite its deprecated status.
  */
 class SoundProfileConditionProviderService : ConditionProviderService() {
-    override fun onConnected() {}
-    override fun onSubscribe(conditionId: Uri?) {}
-    override fun onUnsubscribe(conditionId: Uri?) {}
+    @Deprecated("Deprecated in Java")
+    override fun onConnected() {
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onSubscribe(conditionId: Uri?) {
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onUnsubscribe(conditionId: Uri?) {
+    }
 }
