@@ -36,13 +36,11 @@
     <string name="select_duration">Duration</string>
     <string name="duration_30m">30m</string>
     <string name="duration_1h">1h</string>
-    <string name="duration_2h">2h</string>
     <string name="duration_3h">3h</string>
     <string name="custom_minutes">Custom</string>
     <string name="custom_duration_format">%1$s (%2$s)</string>
     <string name="set_duration_title">Set duration</string>
     <string name="timer_min_duration_error">A minimum of 1 minute is required to set the timer.</string>
-    <string name="timer_active_until">Until %s</string>
     <string name="time_remaining">Remaining: %s</string>
     <string name="time_remaining_qsTile_subtitle">%s left</string>
     <string name="time_until_qsTile_subtitle">Until %s</string>
@@ -54,7 +52,6 @@
     <string name="time_format_hours_minutes">%1$d h %2$d m</string>
     <string name="time_format_hours_only">%1$d h</string>
     <string name="time_format_minutes_only">%1$d m</string>
-    <string name="time_format_seconds_only">%1$d s</string>
     <string name="temporary_mute_title">Temporary mute</string>
     <string name="temporary_mute_desc">Set how long to keep your phone muted before returning to the previous sound mode (%s).</string>
     <string name="category_sound_mode_title">Sound Mode</string>
