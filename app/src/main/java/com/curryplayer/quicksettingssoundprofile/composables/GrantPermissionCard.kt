@@ -61,8 +61,8 @@ fun RenderGrantPermissionCard(modifier: Modifier = Modifier, outerPadding: Int =
             .padding(outerPadding.dp),
         shape = MaterialTheme.shapes.extraLarge,
         colors = CardDefaults.elevatedCardColors(
-            containerColor = MaterialTheme.colorScheme.primaryContainer,
-            contentColor = MaterialTheme.colorScheme.onPrimaryContainer
+            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+            contentColor = MaterialTheme.colorScheme.onSurface
         ),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
@@ -76,7 +76,7 @@ fun RenderGrantPermissionCard(modifier: Modifier = Modifier, outerPadding: Int =
             Box(
                 modifier = Modifier
                     .size(80.dp)
-                    .background(MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.1f), CircleShape),
+                    .background(MaterialTheme.colorScheme.primaryContainer, CircleShape),
                 contentAlignment = Alignment.Center
             ) {
                 Image(
@@ -101,7 +101,8 @@ fun RenderGrantPermissionCard(modifier: Modifier = Modifier, outerPadding: Int =
             Text(
                 text = stringResource(R.string.grant_do_not_disturb_permission_desc),
                 textAlign = TextAlign.Center,
-                style = MaterialTheme.typography.bodyLarge
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
             Spacer(modifier = Modifier.height(24.dp))
