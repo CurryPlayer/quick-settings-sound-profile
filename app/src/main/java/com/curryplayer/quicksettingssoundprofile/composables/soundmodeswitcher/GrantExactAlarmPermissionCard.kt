@@ -55,10 +55,11 @@ fun RenderGrantExactAlarmPermission(
                 .padding(bottom = 16.dp),
             border = BorderStroke(
                 width = 1.dp,
-                color = MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
+                color = MaterialTheme.colorScheme.outlineVariant
             ),
             colors = CardDefaults.cardColors(
-                containerColor = MaterialTheme.colorScheme.primaryContainer,
+                containerColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+                contentColor = MaterialTheme.colorScheme.onSurface,
             ),
             shape = MaterialTheme.shapes.medium
         ) {
@@ -73,7 +74,7 @@ fun RenderGrantExactAlarmPermission(
                     modifier = Modifier
                         .size(40.dp)
                         .background(
-                            MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.1f),
+                            MaterialTheme.colorScheme.primaryContainer,
                             CircleShape
                         ),
                     contentAlignment = Alignment.Center
@@ -90,14 +91,14 @@ fun RenderGrantExactAlarmPermission(
                     text = stringResource(R.string.grant_exact_alarm_title),
                     style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.Bold,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                    color = MaterialTheme.colorScheme.onSurface,
                     textAlign = TextAlign.Center
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
                     text = stringResource(R.string.grant_exact_alarm_desc),
                     style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                     textAlign = TextAlign.Center
                 )
                 Spacer(modifier = Modifier.height(8.dp))

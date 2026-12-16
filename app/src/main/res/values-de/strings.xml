@@ -36,13 +36,11 @@
     <string name="select_duration">Dauer</string>
     <string name="duration_30m">30 Min</string>
     <string name="duration_1h">1 Std</string>
-    <string name="duration_2h">2 Std</string>
     <string name="duration_3h">3 Std</string>
     <string name="custom_minutes">Benutzerdefiniert</string>
     <string name="custom_duration_format">%1$s (%2$s)</string>
     <string name="set_duration_title">Dauer einstellen</string>
     <string name="timer_min_duration_error">Es ist mindestens 1 Minute notwendig, um den Timer einzustellen.</string>
-    <string name="timer_active_until">Bis %s</string>
     <string name="time_remaining">Verbleibend: %s</string>
     <string name="time_remaining_qsTile_subtitle">Noch %s</string>
     <string name="time_until_qsTile_subtitle">Bis %s</string>
@@ -54,7 +52,6 @@
     <string name="time_format_hours_minutes">%1$d Std. %2$d Min.</string>
     <string name="time_format_hours_only">%1$d Std.</string>
     <string name="time_format_minutes_only">%1$d Min.</string>
-    <string name="time_format_seconds_only">%1$d Sek.</string>
     <string name="temporary_mute_title">Zeitweises Stummschalten</string>
     <string name="temporary_mute_desc">Lege fest, wie lange dein Telefon stummgeschaltet bleiben soll, bevor zum vorherigen Sound-Modus (%s) zurückgekehrt wird.</string>
     <string name="category_sound_mode_title">Sound-Modus</string>

@@ -1,0 +1,2 @@
+Improvements:
+- Update Material 3 color roles for components to better match the “Bold” color scheme

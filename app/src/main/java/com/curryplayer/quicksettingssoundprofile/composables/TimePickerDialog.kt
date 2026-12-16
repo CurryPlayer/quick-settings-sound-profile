@@ -57,7 +57,7 @@ fun RenderTimePickerDialog(
             Text(
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.primary,
+                color = MaterialTheme.colorScheme.onSurface,
             )
         },
         confirmButton = {

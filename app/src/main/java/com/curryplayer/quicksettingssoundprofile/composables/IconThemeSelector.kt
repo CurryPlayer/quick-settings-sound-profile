@@ -68,18 +68,33 @@ private fun IconThemeCard(
     option: IconTheme,
     modifier: Modifier = Modifier,
 ) {
+    val disabledColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f)
+    val iconTint = when {
+        !hasPermission -> disabledColor
+        isSelected -> MaterialTheme.colorScheme.onSecondaryContainer
+        else -> MaterialTheme.colorScheme.onSurface
+    }
+
     OutlinedCard(
         onClick = onClick,
         enabled = hasPermission,
         modifier = modifier.fillMaxWidth().semantics { selected = isSelected },
         border = BorderStroke(
             width = if (isSelected) 2.dp else 1.dp,
-            color = if (isSelected) MaterialTheme.colorScheme.primary
-            else MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
+            color = when {
+                isSelected && hasPermission -> MaterialTheme.colorScheme.secondary
+                isSelected -> disabledColor
+                else -> MaterialTheme.colorScheme.outlineVariant
+            },
         ),
         shape = MaterialTheme.shapes.large,
         colors = CardDefaults.outlinedCardColors(
-            containerColor = if (isSelected) MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.3f) else Color.Transparent
+            containerColor = if (isSelected) MaterialTheme.colorScheme.secondaryContainer else Color.Transparent,
+            disabledContainerColor = if (isSelected) {
+                MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)
+            } else {
+                Color.Transparent
+            },
         )
     ) {
         Row(
@@ -87,19 +102,19 @@ private fun IconThemeCard(
             horizontalArrangement = Arrangement.SpaceEvenly,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            ThemeIcon(option.ringIcon, hasPermission)
-            ThemeIcon(option.vibrateIcon, hasPermission)
-            ThemeIcon(option.silentIcon, hasPermission)
+            ThemeIcon(option.ringIcon, iconTint)
+            ThemeIcon(option.vibrateIcon, iconTint)
+            ThemeIcon(option.silentIcon, iconTint)
         }
     }
 }
 
 @Composable
-private fun ThemeIcon(iconRes: Int, isEnabled: Boolean) {
+private fun ThemeIcon(iconRes: Int, tint: Color) {
     Icon(
         painter = painterResource(id = iconRes),
         contentDescription = null,
         modifier = Modifier.size(28.dp),
-        tint = if (isEnabled) MaterialTheme.colorScheme.onSurface else Color.Gray
+        tint = tint
     )
 }
